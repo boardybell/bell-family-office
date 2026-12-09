@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="description" content="Page not found. Stella has checked.">
 <title>Page not found · Bell Family Office</title>
 <link rel="stylesheet" href="/fonts/brand/fonts.css">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -17,7 +18,7 @@ body{min-height:100vh;min-height:100svh;background:var(--bg);color:var(--ink);fo
 .nf-main{flex:1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;max-width:1180px;width:100%;margin:0 auto;padding:clamp(36px,6vw,80px) max(5vw,20px)}
 .nf-plate{margin:0}
 .nf-plate img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
-.nf-label{font:500 12px/1.4 var(--label);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+.nf-kicker{display:block;font:500 12px/1.4 var(--label);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:0 0 16px}
 .nf-main h1{font-family:var(--display);font-weight:var(--dw,400);font-size:clamp(38px,5vw,60px);line-height:1.04;margin:0 0 20px;color:var(--ink)}
 .nf-main p{margin:0 0 14px;max-width:32em}
 .nf-close{font-style:italic;color:var(--muted)}
@@ -30,13 +31,12 @@ body{min-height:100vh;min-height:100svh;background:var(--bg);color:var(--ink);fo
 <body>
 <header class="nf-head"><a href="/"><img src="/images/brand/wordmark-sm-navy.svg" alt="Bell Family Office" width="1125" height="153"></a></header>
 <main class="nf-main" id="main">
-  <figure class="nf-plate"><img src="/images/brand/stella-404.jpg" alt="Engraving of a small dachshund sitting beside an empty mailroom cabinet, one paw on an envelope" width="1536" height="801"></figure>
+  <figure class="nf-plate"><picture><source type="image/webp" srcset="/images/brand/stella-404-800.webp 800w, /images/brand/stella-404.webp 1400w" sizes="(min-width: 760px) 45vw, 92vw"><img src="/images/brand/stella-404.jpg" alt="Engraving of a small dachshund sitting beside an empty mailroom cabinet, one paw on an envelope" width="1400" height="730" fetchpriority="high"></picture></figure>
   <div>
-    <p class="nf-label">Error 404 · Page not found</p>
-    <h1><span class="sr">Page not found. </span>Stella has checked.</h1>
+    <h1><span class="nf-kicker">Error 404 · Page not found</span>Stella has checked.</h1>
     <p>The page you asked for is not on file. Our Chief of Market Surveillance &amp; Security searched every pigeonhole, twice, and found one envelope, which she is holding for questioning.</p>
     <p class="nf-close">Correspondence that cannot be delivered is returned to the sender. Please accept this page as yours.</p>
-    <a class="nf-home" href="/">Return to the overview &rarr;</a>
+    <a class="nf-home" href="/">Back to the overview &rarr;</a>
   </div>
 </main>
 <footer class="nf-foot">Bell Family Office · Jackson, Wyoming</footer>
