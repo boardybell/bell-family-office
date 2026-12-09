@@ -73,3 +73,40 @@
 .look-teton .office-plate img{aspect-ratio:4/5;object-position:50% 45%}
 @media (max-width:860px){.look-teton .office-plate img{aspect-ratio:4/3}}
 @media (max-width:860px){.look-teton .office-lead{grid-template-columns:minmax(0,1fr)}}
+.look-teton .bf-firm p,.look-teton .bf-base{color:rgba(253,246,236,.66)}
+.look-teton .bf-nav a,.look-teton .bf-links a{color:var(--cream)}
+.look-teton .bf-top{border-color:var(--rule-dark)}
+.look-teton .bf-legal p{color:rgba(253,246,236,.78)}
+.look-teton .hero-photo .label{color:var(--cream)} /* item 2: legible location line over the photograph */
+/* item 6: featured engraving sits on paper, like every other plate */
+.look-teton .hub-cards-dark .feat-plate{background:var(--cream)}
+/* item 8: display sizes brought to the siblings' scale (BB&Co hero 54px) */
+.look-teton .hero-photo .hero-title{font-size:clamp(2.6rem,4vw,3.4rem);line-height:1.06}
+.look-teton .page-title{font-size:clamp(2.2rem,3.6vw,3rem)}
+.look-teton .article-title{font-size:clamp(2rem,3.4vw,2.75rem)}
+.look-teton .tier-name{font-size:1.6rem}
+/* item 10: phone hero matches the siblings: headline over the photograph, peaks kept clear */
+@media (max-width:860px){
+  .look-teton .bh-over{position:absolute;background:linear-gradient(180deg,rgba(13,22,38,.72),rgba(13,22,38,0))}
+  .look-teton .hero-photo{display:flex;align-items:flex-end;min-height:max(640px,90svh);padding-top:0}
+  .look-teton .hero-bg{position:absolute;inset:0;height:auto}
+  .look-teton .hero-bg::after{display:none}
+  .look-teton .hero-bg img{object-position:76% 50%}
+  .look-teton .hero-photo::after{display:block;background:linear-gradient(0deg,rgba(13,22,38,.97) 0%,rgba(13,22,38,.88) 42%,rgba(13,22,38,.15) 66%,rgba(13,22,38,.35) 100%)}
+  .look-teton .hero-in{padding-top:0;padding-bottom:2.5rem}
+}
+.look-teton .tier-bfo .tier-link{color:var(--cream)}
+/* pass 2: darker scrim behind the desktop nav */
+.look-teton .bh-over{background:linear-gradient(180deg,rgba(13,22,38,.88),rgba(13,22,38,.62))}
+/* pass 2: phone hero buttons above the fold on short screens */
+@media (max-width:860px){.look-teton .hero-photo{min-height:clamp(560px,86svh,760px)}.look-teton .bh-over{background:linear-gradient(180deg,rgba(13,22,38,.8),rgba(13,22,38,.25))}}
+/* pass 2: footer leads into the disclosure sooner */
+.look-teton .bf{border-top:0;padding-top:2.6rem}
+.look-teton .bf-top{padding-bottom:1.4rem;margin-bottom:1.4rem}
+/* pass 2: writing as a ruled index, not boxed cards */
+.look-teton .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2.5rem;border-top:1px solid var(--navy)}
+.look-teton .card{border:0;border-bottom:1px solid var(--line);background:none;padding:1.3rem 0;box-shadow:none!important}
+.look-teton .card:hover .card-title{color:var(--gold-ink)}
+.look-teton .card-deck{padding-bottom:0;margin-bottom:1rem;font-style:italic;color:var(--warm)}
+.look-teton .cards{align-items:start}
+@media (max-width:700px){.look-teton .cards{grid-template-columns:1fr}}

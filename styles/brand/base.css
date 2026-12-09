@@ -247,3 +247,46 @@ em{font-style:italic}
 .membership-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(2rem,5vw,4.5rem);align-items:start;padding-bottom:clamp(4rem,8vw,7rem)}
 .membership-grid .membership{padding:0}
 @media (max-width:860px){.membership-grid{grid-template-columns:1fr}}
+
+/* brand pass 2: wordmark lockup + Bond Bell & Co footer structure */
+.wm{display:block;line-height:0}
+.wm-img{display:block;width:clamp(210px,20vw,290px);height:auto}
+.bf-top{display:flex;justify-content:space-between;align-items:flex-start;gap:2rem;flex-wrap:wrap;padding-bottom:2rem;border-bottom:1px solid var(--line);margin-bottom:1.6rem}
+.bf-wm-img{display:block;width:220px;height:auto;margin-bottom:.8rem}
+.bf-firm p{margin:0;color:var(--warm)}
+.bf-nav,.bf-links{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem}
+.bf-nav a,.bf-links a{font-family:var(--label);font-weight:500;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.bf-legal{border-top:0;padding-top:0;max-width:52rem}
+.bf-legal p{font-size:.86rem;line-height:1.6;margin:0 0 .8rem}
+.bf-links{margin-top:1.4rem;padding-bottom:1.2rem}
+.bf-base{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem 1.5rem;text-transform:uppercase;letter-spacing:.1em;font-size:.66rem}
+.bf-base span:last-child{margin-left:0}
+@media (max-width:860px){.wm-img{width:190px}}
+@media (max-width:600px){.bf-top{flex-direction:column;gap:1.2rem}.bf-nav,.bf-links{gap:.2rem 1.2rem}}
+.label .pc{color:var(--warm);letter-spacing:.12em}
+/* item 12: one style for standalone links; tighter Proposals lead; one-line filters on phones */
+.back,.tier-link,.more,.next a{font-family:var(--label);font-weight:500;color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:1px;text-underline-offset:.3em;border-bottom:0}
+.back{display:inline-block;min-height:0;padding:.7rem 0;font-size:.8rem}
+.tier-link,.more{font-size:.78rem;letter-spacing:.04em;text-transform:none;padding-bottom:0}
+.next a{font-size:1rem}
+.page-head-short + .prose-sections{padding-top:0}
+.page-head-short + .prose-sections section:first-child,.page-head-short + .prose-sections > :first-child{margin-top:.5rem}
+@media (max-width:600px){
+  .filters{flex-wrap:nowrap;gap:0 1rem;overflow-x:auto;scrollbar-width:none}
+  .filters button{font-size:.78rem;white-space:nowrap;flex:none}
+}
+/* item 7 (walk-back: revert this commit): quieter emphasis on Counsel and Proposals, wording unchanged */
+.pull{font-size:1.3rem!important;line-height:1.4!important;margin:1.4rem 0;padding-left:1rem}
+/* pass 2 refinements */
+.inline-link{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:.2em}
+.more{white-space:nowrap}
+.counsel-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,22rem);gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.counsel-intro{padding-bottom:1rem}
+.counsel-layout .prose-sections{padding-top:0}
+.counsel-layout .prose-sections section:first-child{margin-top:1.5rem}
+.counsel-aside{position:sticky;top:2rem;padding-top:clamp(3rem,6vw,5rem)}
+.counsel-aside .counsel-plate{max-width:none}
+.counsel-aside .counsel-plate img{aspect-ratio:auto}
+@media (max-width:860px){.counsel-layout{grid-template-columns:1fr}.counsel-aside{position:static;order:-1;padding-top:2rem;max-width:18rem}}
+@media (max-width:600px){.sec-head-row{flex-wrap:wrap;row-gap:.75rem}}
+.counsel-aside .plate{background:var(--bg)}

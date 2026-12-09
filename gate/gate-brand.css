@@ -17,9 +17,14 @@ html.bfo-locked{background:#0D1626}
 .bfo-gate button{width:100%;min-height:48px;margin-top:8px;background:#16233B;border:1px solid #16233B;color:#FDF6EC;font-family:'IBM Plex Sans',Arial,sans-serif;font-weight:500;font-size:13px;letter-spacing:.12em;text-transform:uppercase;border-radius:2px;cursor:pointer;transition:background .2s}
 .bfo-gate button:hover{background:#0D1626}
 .bfo-gate button:focus-visible,.bfo-gate-back:focus-visible{outline:2px solid #B98B3E;outline-offset:3px}
-.bfo-gate-back{display:inline-flex;align-items:center;min-height:44px;margin-top:14px;font-family:'IBM Plex Sans',Arial,sans-serif;font-weight:500;font-size:13px;color:#16233B;text-decoration:underline;text-decoration-color:#B98B3E;text-underline-offset:.3em}
+.bfo-gate-back{display:inline-block;padding:12px 0;margin-top:4px;font-family:'IBM Plex Sans',Arial,sans-serif;font-weight:500;font-size:13px;color:#16233B;text-decoration:underline;text-decoration-color:#B98B3E;text-underline-offset:.3em}
 @media (max-width:600px){
   .bfo-gate{align-items:flex-start;padding:16px;background-position:70% 30%}
   .bfo-gate-panel{padding:30px 22px 22px;margin-top:6vh}
   .bfo-gate-title{font-size:24px}
 }
+.bfo-gate-firm img{display:block;width:250px;max-width:100%;height:auto}
+.bfo-gate-sub{margin-top:12px}
+/* pass 2: neutral idle state, tighter gap */
+.bfo-gate-error:empty{min-height:0;margin:0}
+.bfo-gate button{margin-top:24px}

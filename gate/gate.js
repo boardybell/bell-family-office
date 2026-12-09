@@ -23,7 +23,7 @@
     gate.className = 'bfo-gate';
     gate.innerHTML =
       '<div class="bfo-gate-panel">' +
-      '<p class="bfo-gate-firm">Bell Family Office</p>' +
+      '<p class="bfo-gate-firm"><img src="/images/brand/wordmark-sm-navy.svg" alt="Bell Family Office, Private Office" width="1125" height="153"></p>' +
       '<p class="bfo-gate-sub"><em>In affiliation with Bond Bell &amp; Co</em></p>' +
       '<h1 class="bfo-gate-title">The writing is in private circulation</h1>' +
       '<p class="bfo-gate-note">Sign the book to enter. The password was provided with your invitation.</p>' +
@@ -61,7 +61,6 @@
       gate.remove();
     });
 
-    form.elements.visitor.focus();
   }
 
   if (document.body) build();
