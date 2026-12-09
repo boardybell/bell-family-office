@@ -17,11 +17,14 @@
   }
 
   function build() {
+    var wm = document.querySelector('a.wm');
+    var home = (wm && wm.getAttribute('href')) || '/';
     var gate = document.createElement('div');
     gate.className = 'bfo-gate';
     gate.innerHTML =
       '<div class="bfo-gate-panel">' +
       '<p class="bfo-gate-firm">Bell Family Office</p>' +
+      '<p class="bfo-gate-sub"><em>In affiliation with Bond Bell &amp; Co</em></p>' +
       '<h1 class="bfo-gate-title">The writing is in private circulation</h1>' +
       '<p class="bfo-gate-note">Sign the book to enter. The password was provided with your invitation.</p>' +
       '<form novalidate>' +
@@ -32,6 +35,7 @@
       '<p class="bfo-gate-error" aria-live="polite"></p>' +
       '<button type="submit">Enter</button>' +
       '</form>' +
+      '<a class="bfo-gate-back" href="' + home + '">\u2190 Return to the overview</a>' +
       '</div>';
     document.body.appendChild(gate);
 
