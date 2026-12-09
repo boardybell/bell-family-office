@@ -297,3 +297,4 @@ em{font-style:italic}
 .person-role{font-family:var(--label);font-weight:500;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink);margin:-.4rem 0 1.2rem}
 .person-text p:not(.person-role){font-size:1.08rem;line-height:1.7;max-width:var(--measure)}
 @media (max-width:640px){.person{grid-template-columns:1fr}.person-img{max-width:14rem}}
+.see-also{margin:0 0 2.5rem}.membership .see-also a{font-size:.8rem}

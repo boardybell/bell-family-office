@@ -110,3 +110,11 @@
 .look-teton .card-deck{padding-bottom:0;margin-bottom:1rem;font-style:italic;color:var(--warm)}
 .look-teton .cards{align-items:start}
 @media (max-width:700px){.look-teton .cards{grid-template-columns:1fr}}
+/* seven nav items: use the menu button below 1000px (was 860) */
+@media (max-width:1000px){
+  .look-teton .nav-toggle{display:block}
+  .look-teton .nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:flex-start;gap:0;background:var(--navy);border-bottom:1px solid var(--line);padding:.5rem var(--gutter) 1.2rem;z-index:30}
+  .look-teton.nav-open .nav{display:flex}
+  .look-teton .nav a{width:100%;padding:.85rem 0;border-bottom:1px solid var(--rule-dark);font-size:.8rem}
+  .look-teton .nav a[aria-current=page]{border-bottom-color:var(--rule-dark);color:var(--gold)}
+}
