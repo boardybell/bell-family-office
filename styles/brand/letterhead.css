@@ -1,0 +1,15 @@
+/* I · Letterhead: closest to the Gemini mockup. Sepia ink, hairline paper cards. */
+.look-letterhead .hero-plate{background:#fff;border:1px solid var(--line);padding:10px}
+.look-letterhead .hero-plate figcaption{margin-top:.7rem}
+.look-letterhead .hero-title{font-size:clamp(2.6rem,4.6vw,4rem)}
+.look-letterhead .tiers-grid{border-top:1px solid var(--rule-strong);padding-top:2rem}
+.look-letterhead .office-plate,.look-letterhead .counsel-plate{background:#fff;border:1px solid var(--line);padding:10px}
+/* review-1 */
+.look-letterhead .nav a{font-size:.72rem;font-weight:500;letter-spacing:.13em;text-transform:uppercase}
+.look-letterhead .nav a[aria-current=page]{color:var(--gold-ink);border-bottom-color:var(--gold)}
+.look-letterhead .hero-plate,.look-letterhead .office-plate,.look-letterhead .counsel-plate,.look-letterhead .feat-plate{background:var(--paper);border-color:var(--line);isolation:isolate}
+.look-letterhead .feat{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+.look-letterhead .bf-base{background:var(--navy);color:rgba(253,246,236,.8);box-shadow:0 0 0 100vmax var(--navy);clip-path:inset(0 -100vmax);border:0;padding:1rem 0;margin-top:1.5rem;margin-bottom:-1.5rem}
+.look-letterhead .tiers-grid{border-top:0;padding-top:0;position:relative}
+.look-letterhead .tiers .sec-head{border-bottom:1px solid var(--rule-strong);padding-bottom:.9rem;box-shadow:0 4px 0 -3px var(--gold)}
+@media (max-width:860px){.look-letterhead .feat{grid-template-columns:1fr}}

@@ -1,0 +1,89 @@
+/* III · Portico: sibling to Bell Asset Management. Centred, double rules, roman numerals. */
+.look-portico{--accent:var(--gold-ink)}
+.look-portico .bh{border-bottom:0}
+.look-portico .bh-in{flex-direction:column;justify-content:center;gap:1.1rem;padding:2.2rem var(--gutter) 0;min-height:0}
+.look-portico .wm{align-items:center;text-align:center}
+.look-portico .wm-name{font-size:2.3rem;letter-spacing:.14em}
+.look-portico .wm-sub{font-family:var(--label);font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-ink);margin-top:.7rem}
+.look-portico .nav{border-top:1px solid var(--navy);border-bottom:1px solid var(--navy);box-shadow:0 3px 0 -2px var(--bg),0 4px 0 -2px var(--navy);width:100%;justify-content:center;padding:.4rem 0;gap:2.6rem}
+.look-portico .nav a{font-family:var(--label);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase}
+.look-portico .nav a[aria-current=page]{border-bottom-color:var(--gold);color:var(--navy)}
+.look-portico .hero-centered{text-align:center;padding-top:clamp(3rem,6vw,5rem);padding-bottom:1rem}
+.look-portico .dbl-rule{display:none}
+.look-portico .hero-centered .hero-title{font-size:clamp(2.8rem,5.6vw,4.8rem)}
+.look-portico .hero-centered .hero-lede{margin:0 auto 2.5rem;max-width:36rem}
+.look-portico .framed{max-width:62rem;margin:0 auto;border:1px solid var(--navy);padding:14px;background:#fff;outline:1px solid var(--line);outline-offset:6px}
+.look-portico .framed img{aspect-ratio:16/8}
+.look-portico .framed figcaption{text-align:center}
+.look-portico .ctas{justify-content:center}
+.look-portico .intro{text-align:center;margin:3rem auto 0;border-top:0;max-width:44rem}
+.look-portico .intro .numeral{margin-bottom:1rem}
+.look-portico .tiers,.look-portico .home-writing{border-top:1px solid var(--navy);box-shadow:inset 0 4px 0 -3px var(--navy)}
+.look-portico .tiers .sec-head{text-align:center;margin-bottom:3rem}
+.look-portico .tier{text-align:left;border-top:1px solid var(--navy);padding-top:1.5rem}
+.look-portico .tier-num{font-family:var(--display);font-style:italic;color:var(--gold);font-size:1.3rem}
+.look-portico .tiers-close{text-align:center;margin:3rem auto 0}
+.look-portico .home-writing .sec-head-row{flex-direction:column;align-items:center;border-bottom:0;gap:.6rem}
+.look-portico .idx{border-top:1px solid var(--navy)}
+.look-portico .idx li{border-bottom:1px solid var(--line)}
+.look-portico .idx a{display:grid;grid-template-columns:4rem 1fr 10rem;gap:1.5rem;align-items:baseline;padding:1.35rem 0;text-decoration:none;color:inherit;transition:background .2s}
+.look-portico .idx a:hover{background:rgba(185,139,62,.06)}
+.look-portico .idx-n{font-family:var(--display);font-style:italic;color:var(--gold);font-size:1.2rem}
+.look-portico .idx-title{display:block;font-family:var(--display);font-size:1.45rem;color:var(--navy);line-height:1.2}
+.look-portico .idx-deck{display:block;font-style:italic;color:var(--warm);margin-top:.3rem}
+.look-portico .idx-m{font-family:var(--label);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--warm);text-align:right;line-height:1.7}
+.look-portico .page-head{text-align:center;margin:0 auto}
+.look-portico .page-head .page-intro{margin:0 auto}
+.look-portico .counsel-head{text-align:left}
+.look-portico .office-plate,.look-portico .counsel-plate{border:1px solid var(--navy);padding:10px;background:#fff}
+.look-portico .filters{justify-content:center}
+.look-portico .article{margin:0 auto}
+.look-portico .article-head{text-align:center}
+.look-portico .bf{background:var(--cream);border-top:1px solid var(--navy);box-shadow:inset 0 4px 0 -3px var(--navy)}
+.look-portico .bf-base span:last-child{color:var(--gold-ink)}
+@media (max-width:860px){
+  .look-portico .bh-in{flex-direction:row;justify-content:space-between;padding:0 var(--gutter);min-height:4.5rem}
+  .look-portico .wm{align-items:flex-start;text-align:left}
+  .look-portico .wm-name{font-size:1.3rem}
+  .look-portico .nav{border:0;box-shadow:none;padding:.5rem var(--gutter) 1.2rem}
+  .look-portico .idx a{grid-template-columns:2.5rem 1fr}
+  .look-portico .idx-m{display:none}
+}
+.look-portico .numeral{display:flex;align-items:center;justify-content:center;gap:.9rem}
+.look-portico .numeral::before,.look-portico .numeral::after{content:'';width:2.5rem;height:1px;background:var(--gold)}
+.look-portico .intro .numeral{font-size:0}
+.look-portico .intro .numeral::before{width:4rem}.look-portico .intro .numeral::after{display:none}
+/* review-1 */
+.look-portico .bh-in{gap:0;padding-top:1.6rem}
+.look-portico .wm{margin-bottom:1.2rem}
+.look-portico .wm-name{font-size:2rem;letter-spacing:.12em}
+.look-portico .wm-sub{margin-top:.45rem}
+.look-portico .nav{box-shadow:none;border-bottom:1px solid var(--navy);min-height:2.75rem}
+.look-portico .bh-in::after{content:'';display:block;width:100%;height:1px;background:var(--navy);margin-top:4px}
+.look-portico .hero-centered{padding-top:clamp(2.5rem,5vw,4rem)}
+.look-portico .hero-centered .hero-title{font-size:clamp(2.6rem,4.6vw,4.1rem)}
+.look-portico .hero-centered .hero-lede{margin-bottom:0}
+.look-portico .hero-centered .ctas{margin:1.8rem 0 2.6rem}
+.look-portico .framed{max-width:54rem;background:var(--paper)}
+.look-portico .framed img{aspect-ratio:2/1}
+.look-portico .plate-engr{background:var(--paper)}
+.look-portico .office-plate,.look-portico .counsel-plate{background:var(--paper)}
+.look-portico .idx-n{color:var(--gold-ink)}
+.look-portico .idx-m{font-size:.72rem;letter-spacing:.08em}
+.look-portico .hub-index .feat{margin-bottom:2rem}
+.look-portico .bf{background:var(--navy);color:rgba(253,246,236,.78);border-top:0;box-shadow:inset 0 3px 0 var(--gold)}
+.look-portico .bf-wm,.look-portico .bf-h{color:var(--cream)}
+.look-portico .bf-firm p:not(.bf-wm),.look-portico .bf-legal,.look-portico .bf-base{color:rgba(253,246,236,.7)}
+.look-portico .bf-legal,.look-portico .bf-base{border-color:var(--rule-dark)}
+.look-portico .bf-base span:last-child{color:var(--gold)}
+.look-portico .bf a:hover{color:var(--gold)}
+@media (max-width:860px){
+  .look-portico .bh-in{padding:0 var(--gutter)}
+  .look-portico .bh-in::after{display:none}
+  .look-portico .wm{margin:0}
+  .look-portico .wm-name{font-size:1.2rem;letter-spacing:.1em}
+  .look-portico .hero-centered .ctas{margin:1.4rem 0 1.8rem}
+  .look-portico .intro{margin-top:1.5rem;padding:2.5rem 0}
+  .look-portico .idx a{grid-template-columns:1.8rem 1fr;gap:.8rem}
+  .look-portico .idx-title{font-size:1.3rem}
+}

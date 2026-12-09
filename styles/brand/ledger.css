@@ -1,0 +1,87 @@
+/* IV · Ledger: Bond Bell & Co inverted. Navy masthead, gold rule, tables. */
+.look-ledger .utility{background:var(--navy-deep);color:rgba(253,246,236,.6);border-bottom:0}
+.look-ledger .utility b,.look-ledger .utility a{color:var(--cream)}
+.look-ledger .bh{background:var(--navy);border-bottom:3px solid var(--gold)}
+.look-ledger .wm,.look-ledger .nav a{color:var(--cream)}
+.look-ledger .wm-sub{color:rgba(253,246,236,.62)}
+.look-ledger .nav a{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase}
+.look-ledger .nav a:hover{color:var(--gold)}
+.look-ledger .nav a[aria-current=page]{border-bottom-color:var(--gold);color:var(--cream)}
+.look-ledger .nav-toggle{border-color:var(--rule-dark)}
+.look-ledger .hero-statement{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(2rem,5vw,5rem);padding-top:clamp(3.5rem,7vw,6.5rem);padding-bottom:clamp(3rem,6vw,5rem);align-items:center}
+.look-ledger .hero-statement .hero-title{font-size:clamp(3.2rem,7.4vw,6.6rem);line-height:1.02;letter-spacing:-.015em;margin:0}
+.look-ledger .boxed{background:#fff;border:1px solid var(--navy);padding:10px;margin-bottom:1.8rem}
+.look-ledger .boxed figcaption{border-top:1px solid var(--line);padding-top:.5rem;margin-top:.6rem}
+.look-ledger .hs-side .hero-lede{font-size:1.1rem}
+.look-ledger .ctas{margin-top:1.4rem}
+.look-ledger .intro{border-top:3px double var(--navy)}
+.look-ledger .tiers{border-top:3px double var(--navy)}
+.look-ledger .tt-scroll{overflow-x:auto}
+.look-ledger .tt{width:100%;border-collapse:collapse;min-width:40rem}
+.look-ledger .tt th,.look-ledger .tt td{text-align:left;vertical-align:top;padding:1.1rem 1.25rem;border-bottom:1px solid var(--line)}
+.look-ledger .tt thead th{background:var(--navy);color:var(--cream);border-bottom:2px solid var(--gold)}
+.look-ledger .tt thead th:first-child{background:var(--navy-deep)}
+.look-ledger .tt-name{display:block;font-family:var(--display);font-size:1.45rem;font-weight:400}
+.look-ledger .tt-role{display:block;font-family:var(--label);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-top:.3rem}
+.look-ledger .tt tbody th{font-family:var(--label);font-weight:500;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink);width:12rem;background:#F6EDDF}
+.look-ledger .tt td:nth-child(2){background:var(--paper)}
+.look-ledger .tt li{padding:.2rem 0 .2rem 1rem;position:relative}
+.look-ledger .tt li::before{content:'—';position:absolute;left:0;color:var(--gold)}
+.look-ledger .tt-body{font-size:.95rem;color:#3A352D}
+.look-ledger .home-writing .sec-head-row{border-bottom:0}
+.look-ledger .led{width:100%;border-collapse:collapse;border-top:2px solid var(--navy)}
+.look-ledger .led thead th{font-family:var(--label);font-weight:500;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);text-align:left;padding:.8rem 1rem;border-bottom:1px solid var(--navy)}
+.look-ledger .led td{padding:1.1rem 1rem;border-bottom:1px solid var(--line);vertical-align:baseline}
+.look-ledger .led tbody tr{transition:background .2s}
+.look-ledger .led tbody tr:hover{background:rgba(185,139,62,.07)}
+.look-ledger .led-d{font-family:var(--label);font-size:.78rem;color:var(--warm);white-space:nowrap;width:9.5rem;font-variant-numeric:tabular-nums}
+.look-ledger .led-f{font-family:var(--label);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink);width:6rem}
+.look-ledger .led a{text-decoration:none;display:block}
+.look-ledger .led-title{font-family:var(--display);font-size:1.3rem;color:var(--navy)}
+.look-ledger .led-deck{display:block;font-style:italic;color:var(--warm);font-size:.95rem}
+.look-ledger .office-plate,.look-ledger .counsel-plate{background:#fff;border:1px solid var(--navy);padding:10px}
+.look-ledger .bf{background:var(--navy);color:rgba(253,246,236,.78);border-top:3px solid var(--gold)}
+.look-ledger .bf-wm,.look-ledger .bf-h{color:var(--cream)}
+.look-ledger .bf-firm p:not(.bf-wm),.look-ledger .bf-legal,.look-ledger .bf-base{color:rgba(253,246,236,.6)}
+.look-ledger .bf-legal,.look-ledger .bf-base{border-color:var(--rule-dark)}
+.look-ledger .bf a:hover{color:var(--gold)}
+@media (max-width:860px){
+  .look-ledger .nav{background:var(--navy)}
+  .look-ledger .nav a{border-color:var(--rule-dark)}
+  .look-ledger .hero-statement{grid-template-columns:1fr}
+  .look-ledger .led-d{display:none}
+  .look-ledger .led thead th:first-child{display:none}
+}
+/* review-1 */
+.look-ledger .utility{background:var(--navy);border-bottom:1px solid rgba(253,246,236,.12)}
+.look-ledger .utility-in{min-height:1.9rem}
+.look-ledger .bh{border-bottom:1px solid var(--gold);color:var(--cream)}
+.look-ledger .bh-in{min-height:4.6rem}
+.look-ledger .nav-toggle{color:var(--cream);border-color:rgba(253,246,236,.55)}
+.look-ledger .hero-statement{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(2rem,4.5vw,4rem);align-items:center;padding-top:clamp(2.5rem,5vw,4.5rem)}
+.look-ledger .hero-statement .hero-title{font-size:clamp(3rem,5.8vw,5.4rem);margin-bottom:1.5rem}
+.look-ledger .hs-text .hero-lede{font-size:1.15rem;max-width:30rem}
+.look-ledger .boxed{background:var(--paper);border:1px solid rgba(22,35,59,.22);margin:0}
+.look-ledger .office-plate,.look-ledger .counsel-plate{background:var(--paper);border-color:rgba(22,35,59,.22)}
+.look-ledger .intro{border-top:0;padding-top:0}
+.look-ledger .tt{border-top:2px solid var(--navy)}
+.look-ledger .tt thead th,.look-ledger .tt thead th:first-child{background:transparent;color:var(--navy);border-bottom:1px solid var(--gold)}
+.look-ledger .tt-name{font-size:1.5rem}
+.look-ledger .tt-role{color:var(--gold-ink)}
+.look-ledger .tt tbody th{width:9rem;background:transparent}
+.look-ledger .tt td:nth-child(2){background:transparent}
+.look-ledger .tt th,.look-ledger .tt td{padding:1rem 1.25rem}
+.look-ledger .tt-mobile .tier{border-top:2px solid var(--navy);padding-top:1rem}
+.look-ledger .hub-ledger .feat{margin-bottom:2rem}
+.look-ledger .feat-plate{background:var(--paper)}
+.look-ledger .bf-legal{color:rgba(253,246,236,.74)}
+@media (max-width:860px){.look-ledger .hero-statement{grid-template-columns:1fr}}
+@media (max-width:600px){
+  .look-ledger .led thead{display:none}
+  .look-ledger .led tr{display:grid;grid-template-columns:auto 1fr;column-gap:.8rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+  .look-ledger .led td{padding:0;border:0}
+  .look-ledger .led-d{display:block!important;width:auto;font-size:.7rem}
+  .look-ledger .led-f{width:auto;font-size:.66rem}
+  .look-ledger .led td:last-child{grid-column:1/-1;margin-top:.4rem}
+  .look-ledger .led-title{font-size:1.25rem}
+}

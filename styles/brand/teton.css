@@ -1,0 +1,75 @@
+/* II · Teton: photographic. Navy chrome, cream pages, Bond Bell & Co footer. */
+.look-teton{--accent:var(--gold-ink)}
+.look-teton .bh{background:var(--navy);border-bottom:1px solid var(--navy-deep);color:var(--cream)}
+.look-teton .wm,.look-teton .nav a{color:var(--cream)}
+.look-teton .wm-sub{color:rgba(253,246,236,.66)}
+.look-teton .nav a:hover{color:var(--gold)}
+.look-teton .nav a[aria-current=page]{border-bottom-color:var(--gold);color:var(--cream)}
+.look-teton .nav-toggle{border-color:var(--rule-dark)}
+.look-teton .bh-over{position:absolute;left:0;right:0;top:0;background:linear-gradient(180deg,rgba(13,22,38,.72),rgba(13,22,38,0));border-bottom:1px solid rgba(253,246,236,.14)}
+.look-teton .hero-photo{min-height:min(92vh,58rem);display:flex;align-items:flex-end;color:var(--cream);background:var(--navy-deep);overflow:hidden}
+.look-teton .hero-bg{position:absolute;inset:0}
+.look-teton .hero-bg img{height:100%;width:100%;object-fit:cover;object-position:62% 50%}
+.look-teton .hero-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,22,38,.86) 0%,rgba(13,22,38,.55) 40%,rgba(13,22,38,0) 72%),linear-gradient(0deg,rgba(13,22,38,.55),rgba(13,22,38,0) 40%)}
+.look-teton .hero-in{position:relative;z-index:2;width:100%;padding-bottom:clamp(3rem,8vh,6rem);padding-top:9rem}
+.look-teton .hero-photo .label{color:var(--gold)}
+.look-teton .hero-photo .hero-title{color:var(--cream);font-size:clamp(2.8rem,6vw,5.2rem);max-width:12ch}
+.look-teton .hero-photo .hero-lede{color:rgba(253,246,236,.86);max-width:30rem}
+.look-teton .hero-photo .btn-solid{background:var(--cream);color:var(--navy);border-color:var(--cream)}
+.look-teton .hero-photo .btn-solid:hover{background:var(--gold);border-color:var(--gold)}
+.look-teton .hero-photo .btn-line{color:var(--cream);border-color:rgba(253,246,236,.6)}
+.look-teton .hero-photo .btn-line:hover{background:var(--cream);color:var(--navy)}
+.look-teton .intro{border-top:0}
+.look-teton .tiers-panels .tiers-grid{gap:0;border:1px solid var(--navy)}
+.look-teton .tiers-panels .tier{padding:clamp(1.75rem,3.5vw,3rem)}
+.look-teton .tiers-panels .tier-bfo{background:var(--navy);color:var(--cream)}
+.look-teton .tier-bfo .tier-name{color:var(--cream)}
+.look-teton .tier-bfo .tier-role{color:var(--gold)}
+.look-teton .tier-bfo .tier-body{color:rgba(253,246,236,.84)}
+.look-teton .tier-bfo .tier-list li{border-color:var(--rule-dark)}
+.look-teton .tier-bbc{background:var(--paper)}
+.look-teton .hub-cards-dark .feat{background:var(--navy);border-color:var(--navy);color:var(--cream)}
+.look-teton .hub-cards-dark .feat .kicker{color:var(--gold)}
+.look-teton .hub-cards-dark .feat-title{color:var(--cream)}
+.look-teton .hub-cards-dark .feat-deck{color:rgba(253,246,236,.72)}
+.look-teton .hub-cards-dark .feat .meta{border-color:var(--rule-dark);color:rgba(253,246,236,.6)}
+.look-teton .hub-cards-dark .meta-go{color:var(--cream)}
+.look-teton .hub-cards-dark .feat-plate{border-color:var(--navy)}
+.look-teton .office-plate img,.look-teton .counsel-plate img{border-radius:1px}
+.look-teton .bf{background:var(--navy);color:rgba(253,246,236,.78);border-top:3px solid var(--gold)}
+.look-teton .bf-wm,.look-teton .bf-h{color:var(--cream)}
+.look-teton .bf-firm p:not(.bf-wm),.look-teton .bf-legal,.look-teton .bf-base{color:rgba(253,246,236,.6)}
+.look-teton .bf-legal,.look-teton .bf-base{border-color:var(--rule-dark)}
+.look-teton .bf a:hover{color:var(--gold)}
+@media (max-width:860px){
+  .look-teton .nav{background:var(--navy)}
+  .look-teton .nav a{border-color:var(--rule-dark)}
+  .look-teton .hero-photo::after{background:linear-gradient(0deg,rgba(13,22,38,.9) 0%,rgba(13,22,38,.55) 55%,rgba(13,22,38,.25))}
+}
+@media (max-width:860px){
+  .look-teton .hero-photo{min-height:46rem}
+  .look-teton .hero-bg img{object-position:74% 30%}
+  .look-teton .hero-photo::after{background:linear-gradient(0deg,rgba(13,22,38,.94) 0%,rgba(13,22,38,.7) 48%,rgba(13,22,38,.05) 78%,rgba(13,22,38,.35) 100%)}
+}
+/* review-1 */
+.look-teton .nav a{font-size:.72rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase}
+.look-teton .hero-photo .hero-title{font-size:clamp(2.8rem,5vw,4.6rem);line-height:1.04}
+.look-teton .tiers-panels .tier{padding:clamp(1.5rem,3vw,2.5rem)}
+.look-teton .tier-list li{padding:.55rem 0 .55rem 1.3rem}
+.look-teton .tier-list li::before{top:1.08rem}
+.look-teton .office-lead{align-items:center}
+.look-teton .bf-legal{color:rgba(253,246,236,.74)}
+@media (max-width:860px){.look-teton .hero-photo .label{color:var(--cream)}}
+@media (max-width:860px){
+  .look-teton .hero-photo{display:block;min-height:0;padding-top:4.5rem}
+  .look-teton .hero-bg{position:relative;inset:auto;height:min(62vw,300px)}
+  .look-teton .hero-bg img{object-position:72% 42%}
+  .look-teton .hero-photo::after{display:none}
+  .look-teton .hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,22,38,0) 55%,var(--navy-deep))}
+  .look-teton .hero-in{padding-top:1.5rem;padding-bottom:2.5rem}
+  .look-teton .bh-over{background:var(--navy)}
+}
+.look-teton .office-lead{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start}
+.look-teton .office-plate img{aspect-ratio:4/5;object-position:50% 45%}
+@media (max-width:860px){.look-teton .office-plate img{aspect-ratio:4/3}}
+@media (max-width:860px){.look-teton .office-lead{grid-template-columns:minmax(0,1fr)}}
