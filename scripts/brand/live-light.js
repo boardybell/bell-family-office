@@ -434,7 +434,7 @@ function start(section) {
   const canvas = section.querySelector('.live-canvas');
   const photo = section.querySelector('.hero-bg img');
   const caption = section.querySelector('.live-caption');
-  if (!canvas || !photo || !caption) return;
+  if (!canvas || !photo) return;
 
   let renderer;
   try {
@@ -480,7 +480,7 @@ function start(section) {
     observer?.disconnect();
     section.removeAttribute('data-light-ready');
     canvas.hidden = true;
-    caption.hidden = true;
+    if (caption) caption.hidden = true;
   }
 
   function sample(now) {
@@ -550,12 +550,12 @@ function start(section) {
         renderer.draw(sun, moon, limb, pointer, drift);
         if (captionDue) {
           const text = captionAt(formatter, sampledAt, sun, moon, limb);
-          if (caption.textContent !== text) caption.textContent = text;
+          if (caption && caption.textContent !== text) caption.textContent = text;
           captionDue = false;
         }
         if (canvas.hidden) {
           canvas.hidden = false;
-          caption.hidden = false;
+          if (caption) caption.hidden = false;
         }
       }
     }
